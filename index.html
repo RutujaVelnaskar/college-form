@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<head>
+    <title>COLLEGE FORM</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/bootswatch/5.3.8/cerulean/bootstrap.min.css" rel="stylesheet">
+</head>
+<body>
+    <h1 class="text-center mt-4">College Form</h1>
+     
+    <div class="d-flex justify-content-center align-items-center vh-100">
+    <div class="p-4 shadow" style="width: 500px; margin-top: 100px;">
+    
+<form onsubmit="return validForm()">
+    <div class="col-10 mb-4">
+    <label for="name" class="form-label">Full Name</label>
+    <input type="text" class="form-control" id="fullname" required>
+    </div>
+    
+    <div class="row mb-4">
+    <div class="col-6">
+    <label for="mobile_no" class="form-label">Mobile Number</label>
+    <input type="text" class="form-control" id="mobileno" required>
+    </div>
+    <div class="col-6">
+    <label for="email" class="form-label">Email ID</label>
+    <input type="text" class="form-control" id="email" required>
+    </div>
+    </div>
+    
+    <div class="row mb-4">
+    <div class="col-6 ">
+    <label for="father_name" class="form-label">Father Name</label>
+    <input type="text" class="form-control" id="fname" required>
+    </div>
+    <div class="col-6">
+    <label for="mother_name" class="form-label">Mother Name</label>
+    <input type="text" class="form-control" id="mname" required>
+    </div>
+    </div>
+    
+    <div class="row mb-4">
+    <div class="col-6">
+        <label for="select_course" class="form-label">Select Course</label>
+        <select class="form-select" id="selection" required>
+            <option selected></option>
+            <option value="mca">MCA</option>
+            <option value="msc">Msc</option>
+            <option value="mba">MBA</option>
+            <option value="Mcom">MCom</option>
+            <option value="ma">MA</option>
+        </select>
+    </div>
+    
+    <div class="col-6">
+        <label for="date" class="form-label">Date</label>
+        <input type="date" class="form-control" id="select_date" required>
+    </div>
+    </div>
+    
+    <div class="row mb-4">
+    <div class="col-6">
+        
+        <label for="gender" class="form-label d-block">Gender</label>
+        <div class="form-check form-check-inline">
+            <input type="radio" name="gender" class="form-check-input" required>
+            <lable for="male" class="form-check-label">Male</lable>
+        </div>
+        <div class="form-check form-check-inline">
+            <input type="radio" name="gender" class="form-check-input" required>
+            <label for="female" class="form-check-label">Female</label>
+        </div>
+    </div>
+    
+    <div class="col-6">
+        <label for="img" class="form-label">Student Photo</label>
+        <input type="file" class="form-control" required>
+    </div>
+    </div>
+    
+    <div class="col-12 mb-4">
+        <label for="student_branch" class="form-label d-block">Student Branch</label>
+        <input type="checkbox" class="form-check-input">Commerse
+        <input type="checkbox" class="form-check-input">Science
+        <input type="checkbox" class="form-check-input">Arts
+    </div>
+    
+    <div class="col-10 mb-4">
+        <label for="address" class="form-label">Address</label>
+        <input type="text" class="form-control address-data" required>
+    </div>
+    
+    </div>
+    </div>
+    <div class="col-4 mb-4">
+    <button type="submit" class="btn btn-secondary button">Submit</button>
+    </div>
+    
+</form>
+    <script src="script.js"></script>
+</body>
+</html>
